@@ -1,0 +1,123 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ce6777;
+}
+
+/* HEADER */
+.header {
+    background: linear-gradient(135deg, #c87187);
+    text-align: center;
+    padding: 40px;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: center;
+}
+
+/* PERSONAJES */
+.section {
+    padding: 40px;
+    text-align: center;
+}
+
+.contenedor-personajes {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.personaje {
+    background: #c64554;
+    padding: 20px;
+    width: 250px;
+    border-radius: 20px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.personaje:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.3);
+}
+
+.personaje img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* SIDEBAR */
+.sidebar {
+    position: fixed;
+    width: 200px;
+    height: 100vh;
+    background: #8e3b4f;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    color: white;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: white;
+    display: block;
+    margin: 10px 0;
+}
+
+/* CONTENIDO */
+.contenido {
+    margin-left: 220px;
+    padding: 40px;
+}
+
+.carrusel{
+    width: 320px;
+    flex-shrink: 0;
+    flex-basis: 320px;
+    overflow: hidden;
+    
+}
+
+.slider {
+    display: flex;
+    width: 400%;
+    animation: carrusel 13s infinite linear;
+}
+
+.track{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 12px;
+    animation: carrusel 18s linear infinite;
+    width: max-content;
+}
+
+.track img {
+    width: 140px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+    flex-basis: 140px;
+}
+/*CARRUSEL*/
+@keyframes carrusel {
+    0%{transform: translateX(0);}
+    100%{transform: translateX(-50%);}
+}
+
+.video{
+    width: 300px;
+    height: 300px;
+}
+
